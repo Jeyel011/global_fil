@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Filipino Digital Learning</title>
+  <link rel="stylesheet" href="global_fil.css">
+  
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="logo">🌐 GFDL</div>
+    <h1>Global Filipino Digital Learning</h1>
+    <p>Matuto, Kumonekta, at Lumago — kahit saan ka man naroroon sa mundo.</p>
+    <button class="btn" onclick="startLearning()">Magsimula Na →</button>
+  </div>
+
+  <!-- IMAGE -->
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="learning">
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div><strong>5,000+</strong>Mag-aaral</div>
+    <div><strong>120+</strong>Kurso</div>
+    <div><strong>30+</strong>Bansa</div>
+  </div>
+
+  <!-- CONTENT WRAPPER (This ensures scroll) -->
+  <div class="content">
+    <!-- SECTION -->
+    <div class="section">
+      <h3>Mag-explore</h3>
+
+      <div class="card" onclick="openSection('Learning Resources')">
+        <div class="card-left">
+          <div class="icon blue">📘</div>
+          <div>
+            <div>Learning Resources</div>
+            <small>Mga Kurso & Tutorials</small>
+          </div>
+        </div>
+        ➜
+      </div>
+
+      <div class="card" onclick="openSection('Community')">
+        <div class="card-left">
+          <div class="icon orange">👥</div>
+          <div>
+            <div>Community</div>
+            <small>Makiisa at Makipagkaibigan</small>
+          </div>
+        </div>
+        ➜
+      </div>
+
+      <div class="card" onclick="openSection('Culture Exchange')">
+        <div class="card-left">
+          <div class="icon lightblue">🌍</div>
+          <div>
+            <div>Culture Exchange</div>
+            <small>Pilipino sa Buong Mundo</small>
+          </div>
+        </div>
+        ➜
+      </div>
+
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="nav-item active" onclick="setActive(this)">🏠<br>Home</div>
+    <div class="nav-item" onclick="setActive(this)">📚<br>Matuto</div>
+    <div class="nav-item" onclick="setActive(this)">👥<br>Komunidad</div>
+    <div class="nav-item" onclick="setActive(this)">🌐<br>Kultura</div>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function startLearning() {
+      alert("Welcome! Let's start learning 🚀");
+    }
+
+    function openSection(section) {
+      alert("Opening " + section);
+    }
+
+    function setActive(el) {
+      document.querySelectorAll('.nav-item').forEach(item => {
+        item.classList.remove('active');
+      });
+      el.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
